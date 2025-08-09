@@ -1,2 +1,3 @@
 # ReadMe.md
 Personal Portfolio Website showcasing my skills, projects, and contact information. Built using HTML, CSS, and JavaScript with a clean and responsive design. Ideal for highlighting my expertise in frontend and backend web development.
+ I specialize in creating responsive and user-friendly websites using HTML, CSS, and JavaScript, along with backend development using NodeJS and ExpressJS. I’m currently sharpening my skills through real-world projects and committed to delivering clean, efficient, and maintainable code. Whether you need a custom website, backend functionality, or fixes for existing projects, I’m here to provide reliable and professional service tailored to your needs. Let’s work together to bring your ideas to life!
